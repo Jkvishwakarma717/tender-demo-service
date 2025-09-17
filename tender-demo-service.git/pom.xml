@@ -9,10 +9,10 @@
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>com.poc</groupId>
-	<artifactId>aws-demo</artifactId>
+	<artifactId>tender-demo-service</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
 	<name>aws-demo</name>
-	<description>Aws demo project for Spring Boot</description>
+	<description>tender-demo-service for Spring Boot</description>
 	<url/>
 	<licenses>
 		<license/>
